@@ -1,0 +1,36 @@
+.ds-panel {
+  padding: 1.25rem;
+  border-radius: 12px;
+  background: #FFFFFF;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
+  border: 1px solid #E5E7EB;
+  transition: all 0.2s ease;
+}
+
+.ds-panel:hover {
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+  border-color: #D1D5DB;
+}
+
+.ds-panel__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.ds-panel__eyebrow {
+  color: #F59E0B;
+  font-weight: 700;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin: 0 0 0.2rem;
+}
+
+.ds-panel__header h3 {
+  margin: 0;
+  font-size: 1.05rem;
+  color: #0F172A;
+  font-weight: 600;
+}

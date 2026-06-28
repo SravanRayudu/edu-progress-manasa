@@ -1,0 +1,82 @@
+.ds-stats-card {
+  padding: 1.15rem 1.25rem;
+  border-radius: 12px;
+  background: #FFFFFF;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
+  border: 1px solid #E5E7EB;
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  position: relative;
+  overflow: hidden;
+  cursor: default;
+  transition: all 0.2s ease;
+}
+
+.ds-stats-card:hover {
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+  border-color: #D1D5DB;
+}
+
+.ds-stats-card__icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}
+
+.ds-stats-card__icon--violet { background: rgba(15, 23, 42, 0.06); color: #0F172A; }
+.ds-stats-card__icon--blue { background: rgba(15, 23, 42, 0.06); color: #334155; }
+.ds-stats-card__icon--orange { background: rgba(245, 158, 11, 0.1); color: #D97706; }
+.ds-stats-card__icon--emerald { background: rgba(16, 185, 129, 0.1); color: #10B981; }
+.ds-stats-card__icon--cyan { background: rgba(15, 23, 42, 0.06); color: #334155; }
+.ds-stats-card__icon--rose { background: rgba(220, 38, 38, 0.1); color: #DC2626; }
+
+.ds-stats-card__body { flex: 1; min-width: 0; }
+
+.ds-stats-card__label {
+  margin: 0 0 0.2rem;
+  color: #64748B;
+  font-size: 0.82rem;
+  font-weight: 500;
+}
+
+.ds-stats-card__value {
+  margin: 0;
+  font-size: 1.45rem;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  color: #0F172A;
+  font-weight: 700;
+}
+
+.ds-stats-card__change {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  color: #10B981;
+  font-size: 0.78rem;
+  font-weight: 600;
+  margin-top: 0.15rem;
+}
+
+.ds-stats-card__glow {
+  position: absolute;
+  top: -30px;
+  right: -30px;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  pointer-events: none;
+  opacity: 0.06;
+}
+
+.ds-stats-card__glow--violet { background: radial-gradient(circle, #0F172A, transparent); }
+.ds-stats-card__glow--blue { background: radial-gradient(circle, #334155, transparent); }
+.ds-stats-card__glow--orange { background: radial-gradient(circle, #F59E0B, transparent); }
+.ds-stats-card__glow--emerald { background: radial-gradient(circle, #10B981, transparent); }
+.ds-stats-card__glow--cyan { background: radial-gradient(circle, #334155, transparent); }
+.ds-stats-card__glow--rose { background: radial-gradient(circle, #DC2626, transparent); }

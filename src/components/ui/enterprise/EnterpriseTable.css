@@ -1,0 +1,93 @@
+.ds-table-wrapper {
+  background: #FFFFFF;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
+  overflow: auto;
+  border: 1px solid #E5E7EB;
+}
+
+.ds-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.ds-table__head {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.ds-table__th {
+  padding: 14px 16px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #64748B;
+  background: #F8FAFC;
+  border-bottom: 1px solid #E5E7EB;
+  white-space: nowrap;
+  user-select: none;
+}
+
+.ds-table__th--sortable {
+  cursor: pointer;
+  transition: color 0.15s ease;
+}
+
+.ds-table__th--sortable:hover {
+  color: #0F172A;
+}
+
+.ds-table__th-content {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.ds-table__sort-icon {
+  font-size: 12px;
+  opacity: 0.5;
+}
+
+.ds-table__body {
+  /* no special styles needed */
+}
+
+.ds-table__row {
+  transition: background 0.15s ease;
+}
+
+.ds-table__row:nth-child(even) {
+  background: #F8FAFC;
+}
+
+.ds-table__row:hover {
+  background: rgba(245, 158, 11, 0.04);
+}
+
+.ds-table__row--clickable {
+  cursor: pointer;
+}
+
+.ds-table__td {
+  padding: 14px 16px;
+  color: #0F172A;
+  border-bottom: 1px solid #F1F5F9;
+  vertical-align: middle;
+}
+
+.ds-table__empty {
+  padding: 48px 16px;
+  text-align: center;
+  color: #94A3B8;
+}
+
+@media (max-width: 640px) {
+  .ds-table__th,
+  .ds-table__td {
+    padding: 10px 12px;
+  }
+}

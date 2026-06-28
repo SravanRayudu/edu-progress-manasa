@@ -1,0 +1,428 @@
+/* ═══════════════════════════════════════════════════════
+   Dashboard Layout Shell — Minimal Academic Portal
+   ═══════════════════════════════════════════════════════ */
+
+.dl-shell {
+  min-height: 100vh;
+  background: #F8FAFC;
+  position: relative;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+/* ═══════════════════════════════════════════════════════
+   Main Content Area
+   ═══════════════════════════════════════════════════════ */
+
+.dl-main {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ═══════════════════════════════════════════════════════
+   Top Bar
+   ═══════════════════════════════════════════════════════ */
+
+.dl-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 1.5rem;
+  background: #FFFFFF;
+  border-bottom: 1px solid #E5E7EB;
+  position: sticky;
+  top: 0;
+  z-index: 30;
+}
+
+.dl-topbar__left {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+/* Search */
+.dl-search {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.6rem 0.9rem;
+  background: #F1F5F9;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  min-width: 280px;
+  transition: all 200ms ease;
+  color: #64748B;
+}
+
+.dl-search:focus-within {
+  border-color: #F59E0B;
+  background: #FFFFFF;
+  box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.1);
+}
+
+.dl-search input {
+  border: 0;
+  outline: 0;
+  background: transparent;
+  width: 100%;
+  font-size: 0.875rem;
+  color: #0F172A;
+  font-family: 'Inter', sans-serif;
+}
+
+.dl-search input::placeholder {
+  color: #94A3B8;
+}
+
+/* ─── Topbar Right Actions ─── */
+.dl-topbar__right {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+}
+
+.dl-topbar__icon-btn {
+  border: 0;
+  background: transparent;
+  color: #64748B;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  position: relative;
+  font-size: 1.1rem;
+  transition: all 180ms ease;
+}
+
+.dl-topbar__icon-btn:hover {
+  background: #F1F5F9;
+  color: #0F172A;
+}
+
+.dl-topbar__icon-btn:focus-visible {
+  outline: 2px solid #F59E0B;
+  outline-offset: 2px;
+}
+
+.dl-topbar__badge {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  background: #DC2626;
+  color: white;
+  font-size: 0.6rem;
+  font-weight: 600;
+  display: grid;
+  place-items: center;
+  line-height: 1;
+  border: 2px solid #FFFFFF;
+}
+
+/* ─── Profile Dropdown ─── */
+.dl-profile {
+  position: relative;
+  margin-left: 0.25rem;
+}
+
+.dl-profile__trigger {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 4px 0.6rem 4px 4px;
+  border: 1px solid #E5E7EB;
+  border-radius: 12px;
+  background: #FFFFFF;
+  cursor: pointer;
+  transition: all 200ms ease;
+}
+
+.dl-profile__trigger:hover {
+  border-color: #CBD5E1;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+.dl-profile__avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  background: #0F172A;
+  color: #F59E0B;
+  font-weight: 700;
+  font-size: 0.85rem;
+  flex-shrink: 0;
+}
+
+.dl-profile__avatar--lg {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  font-size: 1rem;
+}
+
+.dl-profile__info {
+  text-align: left;
+}
+
+.dl-profile__info strong {
+  display: block;
+  font-size: 0.825rem;
+  color: #0F172A;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.dl-profile__info p {
+  margin: 0;
+  color: #64748B;
+  font-size: 0.7rem;
+  font-weight: 500;
+}
+
+.dl-profile__chevron {
+  font-size: 0.8rem;
+  color: #94A3B8;
+  transition: transform 200ms ease;
+}
+
+.dl-profile__chevron--open {
+  transform: rotate(180deg);
+}
+
+/* ─── Dropdown Menu ─── */
+.dl-dropdown {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  width: 250px;
+  background: #FFFFFF;
+  border-radius: 14px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08), 0 1px 2px rgba(0, 0, 0, 0.04);
+  border: 1px solid #E5E7EB;
+  padding: 0.4rem;
+  z-index: 100;
+}
+
+.dl-dropdown__header {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.6rem;
+}
+
+.dl-dropdown__header strong {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #0F172A;
+}
+
+.dl-dropdown__header p {
+  margin: 0.1rem 0 0;
+  color: #64748B;
+  font-size: 0.75rem;
+}
+
+.dl-dropdown__divider {
+  height: 1px;
+  background: #E5E7EB;
+  margin: 0.25rem 0;
+}
+
+.dl-dropdown__item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.65rem 0.7rem;
+  border: 0;
+  background: transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #334155;
+  transition: all 180ms ease;
+  text-align: left;
+  font-family: 'Inter', sans-serif;
+}
+
+.dl-dropdown__item:hover {
+  background: #F1F5F9;
+  color: #0F172A;
+}
+
+.dl-dropdown__item--danger:hover {
+  background: rgba(220, 38, 38, 0.06);
+  color: #DC2626;
+}
+
+.dl-dropdown__item:focus-visible {
+  outline: 2px solid #F59E0B;
+  outline-offset: -2px;
+}
+
+/* ═══════════════════════════════════════════════════════
+   Main Content
+   ═══════════════════════════════════════════════════════ */
+
+.dl-content {
+  flex: 1;
+  padding: 1.5rem 2rem;
+  overflow-y: auto;
+}
+
+/* ═══════════════════════════════════════════════════════
+   Bottom Navigation Dock
+   ═══════════════════════════════════════════════════════ */
+
+.dl-dock {
+  position: fixed;
+  bottom: 1.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.375rem;
+  padding: 0.5rem;
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08), 0 1px 2px rgba(0, 0, 0, 0.04);
+  border: 1px solid #E5E7EB;
+  z-index: 50;
+}
+
+.dl-dock__item {
+  position: relative;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  background: transparent;
+  color: #64748B;
+  cursor: pointer;
+  transition: all 200ms ease;
+  text-decoration: none;
+}
+
+.dl-dock__item:hover {
+  background: #F1F5F9;
+  color: #0F172A;
+}
+
+.dl-dock__item--active {
+  background: rgba(245, 158, 11, 0.12);
+  color: #F59E0B;
+}
+
+.dl-dock__item--active:hover {
+  background: rgba(245, 158, 11, 0.18);
+  color: #D97706;
+}
+
+.dl-dock__tooltip {
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+  background: #0F172A;
+  color: #FFFFFF;
+  font-size: 0.75rem;
+  font-weight: 500;
+  padding: 0.3rem 0.6rem;
+  border-radius: 6px;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 180ms ease;
+}
+
+.dl-dock__item:hover .dl-dock__tooltip {
+  opacity: 1;
+}
+
+/* ═══════════════════════════════════════════════════════
+   Responsive Breakpoints
+   ═══════════════════════════════════════════════════════ */
+
+@media (max-width: 960px) {
+  .dl-topbar {
+    padding: 0.7rem 1rem;
+  }
+
+  .dl-content {
+    padding: 1rem;
+  }
+
+  .dl-dock {
+    gap: 0.25rem;
+    padding: 0.4rem;
+  }
+
+  .dl-dock__item {
+    width: 36px;
+    height: 36px;
+  }
+}
+
+@media (max-width: 640px) {
+  .dl-topbar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.6rem;
+  }
+
+  .dl-topbar__left {
+    width: 100%;
+  }
+
+  .dl-topbar__right {
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+  .dl-search {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .dl-profile__info {
+    display: none;
+  }
+
+  .dl-profile__trigger {
+    padding: 4px;
+  }
+
+  .dl-profile__chevron {
+    display: none;
+  }
+
+  .dl-content {
+    padding: 0.75rem;
+  }
+
+  .dl-dock {
+    gap: 0.125rem;
+    padding: 0.35rem;
+    bottom: 0.75rem;
+  }
+
+  .dl-dock__item {
+    width: 34px;
+    height: 34px;
+  }
+}

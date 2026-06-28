@@ -1,0 +1,36 @@
+.section-title {
+  max-width: 720px;
+  margin: 0 auto 3rem;
+}
+
+.section-title--left {
+  margin: 0 0 2.5rem;
+}
+
+.section-title__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-bottom: 0.75rem;
+  color: #F59E0B;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.section-title__title {
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  line-height: 1.15;
+  margin-bottom: 0.75rem;
+  letter-spacing: -0.02em;
+  color: #0F172A;
+  font-weight: 700;
+}
+
+.section-title__description {
+  color: #64748B;
+  font-size: 1rem;
+  line-height: 1.7;
+  max-width: 600px;
+}

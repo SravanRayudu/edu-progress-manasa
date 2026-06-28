@@ -1,0 +1,70 @@
+.ds-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 0;
+}
+
+.ds-pagination__info {
+  margin: 0;
+  font-size: 13px;
+  color: #64748B;
+}
+
+.ds-pagination__controls {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.ds-pagination__btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 36px;
+  height: 36px;
+  padding: 0 8px;
+  border: 1px solid #E5E7EB;
+  background: #FFFFFF;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #0F172A;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.ds-pagination__btn:hover:not(:disabled):not(.ds-pagination__btn--active) {
+  background: #F8FAFC;
+  border-color: #D1D5DB;
+  color: #334155;
+}
+
+.ds-pagination__btn--active {
+  background: #F59E0B;
+  border-color: #F59E0B;
+  color: #ffffff;
+}
+
+.ds-pagination__btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.ds-pagination__ellipsis {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  color: #94A3B8;
+  font-size: 14px;
+}
+
+@media (max-width: 640px) {
+  .ds-pagination {
+    flex-direction: column;
+    gap: 12px;
+  }
+}

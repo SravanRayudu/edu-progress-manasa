@@ -1,0 +1,56 @@
+.ds-empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 64px 24px;
+  text-align: center;
+}
+
+.ds-empty-state__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #F8FAFC;
+  color: #94A3B8;
+  margin-bottom: 20px;
+}
+
+.ds-empty-state__icon svg {
+  width: 28px;
+  height: 28px;
+}
+
+.ds-empty-state__title {
+  margin: 0 0 8px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #0F172A;
+}
+
+.ds-empty-state__description {
+  margin: 0 0 24px;
+  font-size: 14px;
+  color: #64748B;
+  max-width: 360px;
+  line-height: 1.6;
+}
+
+.ds-empty-state__action {
+  padding: 10px 24px;
+  background: #0F172A;
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.ds-empty-state__action:hover {
+  background: #1E293B;
+}

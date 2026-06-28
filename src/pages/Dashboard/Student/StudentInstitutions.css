@@ -1,0 +1,172 @@
+/* ═══════════════════════════════════════════════════════
+   Student Institutions - Minimal Academic Portal
+   ═══════════════════════════════════════════════════════ */
+
+.student-institutions {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.inst-header h1 {
+  font-size: 1.8rem;
+  margin: 0 0 0.25rem;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #0F172A;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.inst-header p {
+  color: #64748B;
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+.inst-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.5rem;
+}
+
+.inst-card {
+  background: #FFFFFF;
+  border-radius: var(--radius-lg);
+  border: 1px solid #E5E7EB;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  position: relative;
+  overflow: hidden;
+  transition: all 200ms ease;
+}
+
+.inst-card:hover {
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  border-color: #E5E7EB;
+}
+
+.inst-card__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.inst-card__icon {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius);
+  background: rgba(245, 158, 11, 0.1);
+  color: #F59E0B;
+  display: grid;
+  place-items: center;
+  font-size: 1.2rem;
+}
+
+.inst-card__tag {
+  background: rgba(16, 185, 129, 0.1);
+  color: #059669;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.2rem 0.6rem;
+  border-radius: var(--radius-full);
+}
+
+.inst-card__body h3 {
+  margin: 0 0 0.25rem;
+  font-size: 1.15rem;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #0F172A;
+  font-weight: 600;
+}
+
+.inst-card__sub {
+  margin: 0 0 1rem;
+  font-size: 0.8rem;
+  color: #64748B;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.inst-card__meta {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  border-top: 1px solid #E5E7EB;
+  padding-top: 1rem;
+}
+
+.inst-card__meta span {
+  display: block;
+  font-size: 0.72rem;
+  color: #64748B;
+  margin-bottom: 0.15rem;
+}
+
+.inst-card__meta strong {
+  display: block;
+  font-size: 0.85rem;
+  color: #0F172A;
+}
+
+.inst-card__cta {
+  border: 0;
+  background: #F8FAFC;
+  color: #0F172A;
+  padding: 0.75rem;
+  border-radius: var(--radius-sm);
+  font-weight: 700;
+  font-size: 0.88rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  transition: all 180ms ease;
+  width: 100%;
+}
+
+.inst-card__cta:hover {
+  background: #0F172A;
+  color: white;
+}
+
+/* Empty State */
+.inst-empty {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: #FFFFFF;
+  border-radius: var(--radius-lg);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+  max-width: 540px;
+  margin: 2rem auto;
+  border: 1px solid #E5E7EB;
+}
+
+.inst-empty__circle {
+  width: 64px;
+  height: 64px;
+  border-radius: 20px;
+  background: rgba(245, 158, 11, 0.1);
+  color: #F59E0B;
+  display: grid;
+  place-items: center;
+  font-size: 1.8rem;
+  margin: 0 auto 1.5rem;
+}
+
+.inst-empty h3 {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  margin: 0 0 0.5rem;
+  color: #0F172A;
+}
+
+.inst-empty p {
+  color: #64748B;
+  font-size: 0.92rem;
+  margin: 0;
+  line-height: 1.6;
+}

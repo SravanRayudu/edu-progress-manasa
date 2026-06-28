@@ -1,0 +1,140 @@
+/* ═══════════════════════════════════════════════════════
+   Student Profile - Minimal Academic Portal
+   ═══════════════════════════════════════════════════════ */
+
+.student-profile-page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.profile-banner-card {
+  background: #FFFFFF;
+  border-radius: var(--radius-lg);
+  border: 1px solid #E5E7EB;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+  padding: 2rem;
+}
+
+.profile-large-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(135deg, #0F172A, #1E293B);
+  color: white;
+  font-size: 2.2rem;
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+}
+
+.profile-banner-card h1 {
+  font-size: 1.6rem;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  margin: 0 0 0.35rem;
+  color: #0F172A;
+  font-weight: 700;
+}
+
+.profile-email-label {
+  margin: 0 0 0.5rem;
+  color: #64748B;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.profile-role-badge {
+  background: rgba(245, 158, 11, 0.1);
+  color: #F59E0B;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.2rem 0.65rem;
+  border-radius: var(--radius-full);
+  display: inline-block;
+}
+
+.profile-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 1.5rem;
+}
+
+.profile-field-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  margin-top: 1rem;
+}
+
+.profile-field-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem;
+  border-radius: var(--radius-sm);
+  background: #F8FAFC;
+}
+
+.field-icon {
+  color: #F59E0B;
+  flex-shrink: 0;
+}
+
+.profile-field-item span {
+  display: block;
+  font-size: 0.72rem;
+  color: #64748B;
+  margin-bottom: 0.15rem;
+}
+
+.profile-field-item strong {
+  display: block;
+  font-size: 0.9rem;
+  color: #0F172A;
+}
+
+.campus-cred-card {
+  border: 1px solid #E5E7EB;
+  border-radius: var(--radius);
+  padding: 1.1rem;
+  background: #F8FAFC;
+}
+
+.campus-cred-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1rem;
+  color: #F59E0B;
+  border-bottom: 1px solid #E5E7EB;
+  padding-bottom: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.campus-cred-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.85rem;
+}
+
+.campus-cred-details span {
+  display: block;
+  font-size: 0.72rem;
+  color: #64748B;
+  margin-bottom: 0.15rem;
+}
+
+.campus-cred-details strong {
+  display: block;
+  font-size: 0.85rem;
+  color: #0F172A;
+}
+
+/* Responsive */
+@media (max-width: 960px) {
+  .profile-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,144 @@
+.hero {
+  position: relative;
+  padding: 6rem 0 0;
+  overflow: hidden;
+  background: #F8FAFC;
+  text-align: center;
+}
+
+.hero__container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero__content {
+  max-width: 800px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+.hero__eyebrow {
+  display: inline-flex;
+  padding: 0.4rem 0.85rem;
+  margin-bottom: 1.25rem;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 999px;
+  background: rgba(245, 158, 11, 0.1);
+  color: #F59E0B;
+  font-weight: 600;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  font-family: 'Inter', sans-serif;
+  font-size: clamp(2.8rem, 5.2vw, 4.4rem);
+  font-weight: 800;
+  line-height: 1.06;
+  letter-spacing: -0.04em;
+  color: #0F172A;
+  margin-bottom: 1.1rem;
+  text-align: center;
+}
+
+.hero__description {
+  font-size: 1.1rem;
+  line-height: 1.75;
+  color: #334155;
+  max-width: 600px;
+  margin: 0 auto 1.8rem;
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  margin-bottom: 1.5rem;
+  justify-content: center;
+}
+
+.hero__points {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  list-style: none;
+  color: #334155;
+  justify-content: center;
+}
+
+.hero__points li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.hero__points li svg {
+  color: #10B981;
+  width: 18px;
+  height: 18px;
+}
+
+.hero__visual {
+  position: relative;
+  width: 100%;
+  margin-top: -2rem;
+}
+
+.hero__illustration-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.hero__illustration-fade {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 40%;
+  background: linear-gradient(to top, transparent, #F8FAFC);
+  z-index: 2;
+  pointer-events: none;
+}
+
+.hero__illustration {
+  display: block;
+  width: 100%;
+  max-width: none;
+}
+
+.hero__dashboard,
+.hero__orb,
+.hero__orb--one,
+.hero__orb--two,
+.hero__mini-card,
+.hero__mini-card--blue,
+.hero__mini-card--orange,
+.hero__mini-card--purple,
+.hero__panel,
+.hero__panel-header,
+.hero__panel-badge,
+.hero__bars,
+.hero__bars span,
+.hero__dashboard-top,
+.hero__dashboard-label,
+.hero__pill,
+.hero__cards {
+  display: none;
+}
+
+@media (max-width: 580px) {
+  .hero {
+    padding-top: 3.4rem;
+  }
+
+  .hero__points {
+    flex-direction: column;
+    align-items: center;
+  }
+}

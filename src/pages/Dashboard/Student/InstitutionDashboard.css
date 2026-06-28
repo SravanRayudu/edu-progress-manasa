@@ -1,0 +1,486 @@
+/* ═══════════════════════════════════════════════════════
+   Institution Dashboard - Minimal Academic Portal
+   ═══════════════════════════════════════════════════════ */
+
+.inst-dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.inst-dashboard__header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  align-items: flex-start;
+}
+
+.back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  border: 1px solid #E5E7EB;
+  background: #FFFFFF;
+  color: #64748B;
+  font-size: 0.88rem;
+  font-weight: 700;
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: all 180ms ease;
+}
+
+.back-btn:hover {
+  background: #F8FAFC;
+  color: #0F172A;
+  transform: translateX(-2px);
+}
+
+.inst-info h1 {
+  font-size: 1.8rem;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  margin: 0 0 0.2rem;
+  color: #0F172A;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.inst-info p {
+  color: #64748B;
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+/* Tabs list styling */
+.inst-tabs-scroll {
+  overflow-x: auto;
+  padding-bottom: 0.2rem;
+  margin: 0 -0.5rem;
+}
+
+.inst-tabs {
+  display: flex;
+  gap: 0.4rem;
+  padding: 0.3rem;
+  background: #F1F5F9;
+  border-radius: var(--radius);
+  width: max-content;
+}
+
+.inst-tab {
+  border: 0;
+  background: transparent;
+  padding: 0.6rem 1.1rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #64748B;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 180ms ease;
+}
+
+.inst-tab:hover {
+  color: #0F172A;
+}
+
+.inst-tab--active {
+  background: #FFFFFF;
+  color: #0F172A;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+/* Main Content Pane */
+.inst-content-pane {
+  background: #FFFFFF;
+  border-radius: var(--radius-lg);
+  border: 1px solid #E5E7EB;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+  padding: 1.5rem;
+  min-height: 380px;
+}
+
+/* Tab specific views */
+.inst-overview-grid {
+  display: grid;
+  grid-template-columns: 1.7fr 1fr;
+  gap: 1.5rem;
+}
+
+.overview-welcome-card {
+  background: linear-gradient(135deg, rgba(245, 158, 11, 0.05) 0%, rgba(15, 23, 42, 0.03) 100%);
+  padding: 1.5rem;
+  border-radius: var(--radius);
+  border: 1px solid rgba(245, 158, 11, 0.1);
+}
+
+.overview-welcome-card h2 {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 1.25rem;
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  color: #0F172A;
+}
+
+.overview-welcome-card p {
+  color: #64748B;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  margin: 0;
+}
+
+.overview-summary-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+
+.summary-metric {
+  background: #F8FAFC;
+  padding: 1rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid #E5E7EB;
+}
+
+.summary-metric span {
+  display: block;
+  font-size: 0.72rem;
+  color: #64748B;
+  margin-bottom: 0.15rem;
+}
+
+.summary-metric strong {
+  display: block;
+  font-size: 0.95rem;
+  color: #0F172A;
+}
+
+.overview-notices-mini h3 {
+  font-size: 1rem;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+  border-bottom: 1px solid #E5E7EB;
+  padding-bottom: 0.5rem;
+  color: #0F172A;
+}
+
+.notice-item {
+  padding: 0.65rem 0;
+  border-bottom: 1px solid #F1F5F9;
+}
+
+.notice-item:last-child {
+  border-bottom: 0;
+}
+
+.notice-date {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #F59E0B;
+  display: block;
+  margin-bottom: 0.15rem;
+}
+
+.notice-item h4 {
+  margin: 0 0 0.15rem;
+  font-size: 0.88rem;
+  color: #0F172A;
+}
+
+.notice-item p {
+  margin: 0;
+  font-size: 0.78rem;
+  color: #64748B;
+  line-height: 1.4;
+}
+
+/* Subjects list */
+.subjects-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.subject-item-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  background: #F8FAFC;
+  border-radius: var(--radius-sm);
+  border: 1px solid #E5E7EB;
+  transition: all 200ms ease;
+}
+
+.subject-item-card:hover {
+  border-color: rgba(245, 158, 11, 0.2);
+}
+
+.subject-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-sm);
+  background: rgba(245, 158, 11, 0.1);
+  color: #F59E0B;
+  display: grid;
+  place-items: center;
+  font-size: 1.25rem;
+}
+
+.subject-body h4 {
+  margin: 0 0 0.15rem;
+  font-size: 0.95rem;
+  color: #0F172A;
+}
+
+.subject-body p {
+  margin: 0;
+  font-size: 0.78rem;
+  color: #64748B;
+}
+
+/* Table styling */
+.inst-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  text-align: left;
+}
+
+.inst-table th {
+  padding: 0.75rem 1rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #64748B;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border-bottom: 1px solid #E5E7EB;
+  background: #F8FAFC;
+}
+
+.inst-table td {
+  padding: 1rem;
+  border-bottom: 1px solid #F1F5F9;
+  font-size: 0.88rem;
+  color: #0F172A;
+}
+
+.inst-table tbody tr:hover td {
+  background: rgba(245, 158, 11, 0.02);
+}
+
+.attendance-summary-banner {
+  padding: 1.25rem;
+  border-radius: var(--radius);
+  background: #F8FAFC;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.attendance-summary-banner span {
+  font-size: 0.78rem;
+  color: #64748B;
+}
+
+.attendance-summary-banner h2 {
+  margin: 0.15rem 0 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #0F172A;
+}
+
+/* Assignment views */
+.assignments-view {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.assignment-card-item {
+  border: 1px solid #E5E7EB;
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  position: relative;
+}
+
+.assignment-status {
+  position: absolute;
+  top: 1.25rem;
+  right: 1.25rem;
+}
+
+.assignment-card-item h4 {
+  margin: 0 0 0.35rem;
+  font-size: 1rem;
+  max-width: 75%;
+  color: #0F172A;
+}
+
+.assignment-card-item p {
+  font-size: 0.85rem;
+  color: #64748B;
+  margin: 0 0 0.75rem;
+  line-height: 1.5;
+}
+
+.assignment-card-item span {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #0F172A;
+}
+
+/* Notice detail */
+.notices-view {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.notice-card {
+  background: #F8FAFC;
+  padding: 1.25rem;
+  border-radius: var(--radius);
+}
+
+.notice-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #E5E7EB;
+  padding-bottom: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.notice-card__header h4 {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #0F172A;
+}
+
+.notice-card__header span {
+  font-size: 0.78rem;
+  color: #64748B;
+}
+
+.notice-card p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #64748B;
+  line-height: 1.55;
+}
+
+/* Teachers directory */
+.teachers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+.teacher-item {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 1rem;
+  background: #F8FAFC;
+  border-radius: var(--radius);
+  border: 1px solid #E5E7EB;
+}
+
+.teacher-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #0F172A;
+  color: white;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.teacher-item h4 {
+  margin: 0 0 0.15rem;
+  font-size: 0.92rem;
+  color: #0F172A;
+}
+
+.teacher-item p {
+  margin: 0;
+  font-size: 0.78rem;
+  color: #64748B;
+}
+
+.teacher-item small {
+  font-size: 0.7rem;
+  color: #F59E0B;
+}
+
+/* Classmates list */
+.classmates-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.classmate-card {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.85rem;
+  background: #F8FAFC;
+  border-radius: var(--radius-sm);
+  border: 1px solid #E5E7EB;
+}
+
+.classmate-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background: #1E293B;
+  color: white;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+.classmate-card h4 {
+  margin: 0;
+  font-size: 0.88rem;
+  color: #0F172A;
+}
+
+.classmate-card p {
+  margin: 0;
+  font-size: 0.72rem;
+  color: #64748B;
+}
+
+/* Error page view */
+.inst-dashboard-error {
+  text-align: center;
+  padding: 4rem 2rem;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.inst-dashboard-error h3 {
+  color: #0F172A;
+}
+
+.inst-dashboard-error p {
+  color: #64748B;
+}
+
+/* Responsive */
+@media (max-width: 960px) {
+  .inst-overview-grid {
+    grid-template-columns: 1fr;
+  }
+}

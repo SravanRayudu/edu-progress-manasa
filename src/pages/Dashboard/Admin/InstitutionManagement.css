@@ -1,0 +1,272 @@
+/* ============================================================
+   Institution Management - Minimal Academic Portal
+   ============================================================ */
+
+.inst-mgmt {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Add Button */
+.inst-mgmt__add-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.65rem 1.25rem;
+  border-radius: var(--radius, 12px);
+  font-weight: 600;
+  font-size: 0.88rem;
+  cursor: pointer;
+  border: 0;
+  background: #0F172A;
+  color: white;
+  transition: all 200ms ease;
+}
+
+.inst-mgmt__add-btn:hover {
+  background: #1E293B;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.2);
+}
+
+/* Stats */
+.inst-mgmt__stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+
+/* Card Grid */
+.inst-mgmt__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1rem;
+}
+
+/* Institution Card */
+.inst-mgmt__card {
+  background: #FFFFFF;
+  border-radius: var(--radius-lg, 16px);
+  border: 1px solid #E5E7EB;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  transition: box-shadow 200ms ease, border-color 200ms ease;
+}
+
+.inst-mgmt__card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  border-color: #D1D5DB;
+}
+
+.inst-mgmt__card-accent {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+}
+
+.inst-mgmt__card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.inst-mgmt__card-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: var(--radius, 12px);
+  display: grid;
+  place-items: center;
+}
+
+.inst-mgmt__card-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.inst-mgmt__card-action {
+  border: 0;
+  background: #F8FAFC;
+  width: 30px;
+  height: 30px;
+  border-radius: var(--radius-sm, 8px);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  color: #64748B;
+  transition: all 180ms ease;
+}
+
+.inst-mgmt__card-action:hover {
+  background: #0F172A;
+  color: white;
+}
+
+.inst-mgmt__card-action--danger:hover {
+  background: #DC2626;
+  color: white;
+}
+
+.inst-mgmt__card-name {
+  margin: 0;
+  font-size: 1.1rem;
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  color: #0F172A;
+}
+
+.inst-mgmt__card-location {
+  margin: 0;
+  font-size: 0.8rem;
+  color: #64748B;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.inst-mgmt__card-stats {
+  display: flex;
+  gap: 1.25rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid #E5E7EB;
+}
+
+.inst-mgmt__card-stats > div {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.78rem;
+  color: #64748B;
+}
+
+.inst-mgmt__card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 0.75rem;
+  border-top: 1px solid #E5E7EB;
+}
+
+.inst-mgmt__card-rating {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: #F59E0B;
+}
+
+.inst-mgmt__card-est {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.75rem;
+  color: #9CA3AF;
+}
+
+/* Modal Form */
+.inst-mgmt__form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.inst-mgmt__form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+}
+
+.inst-mgmt__form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.inst-mgmt__form-group label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #0F172A;
+}
+
+.inst-mgmt__form-group input,
+.inst-mgmt__form-group select,
+.inst-mgmt__form-group textarea {
+  padding: 0.7rem 0.95rem;
+  border-radius: var(--radius, 12px);
+  border: 1px solid #E5E7EB;
+  font-size: 0.88rem;
+  width: 100%;
+  outline: 0;
+  transition: border 180ms ease;
+  font-family: inherit;
+  resize: vertical;
+  background: #FFFFFF;
+}
+
+.inst-mgmt__form-group input:focus,
+.inst-mgmt__form-group select:focus,
+.inst-mgmt__form-group textarea:focus {
+  border-color: #0F172A;
+  box-shadow: 0 0 0 3px rgba(15, 23, 42, 0.06);
+}
+
+.inst-mgmt__modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  width: 100%;
+}
+
+.inst-mgmt__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.65rem 1.25rem;
+  border-radius: var(--radius, 12px);
+  font-weight: 600;
+  font-size: 0.88rem;
+  cursor: pointer;
+  border: 0;
+  transition: all 200ms ease;
+}
+
+.inst-mgmt__btn--primary {
+  background: #0F172A;
+  color: white;
+}
+
+.inst-mgmt__btn--primary:hover {
+  background: #1E293B;
+}
+
+.inst-mgmt__btn--outline {
+  background: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  color: #0F172A;
+}
+
+.inst-mgmt__btn--outline:hover {
+  background: #F8FAFC;
+}
+
+/* Responsive */
+@media (max-width: 1100px) {
+  .inst-mgmt__stats { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 768px) {
+  .inst-mgmt__stats { grid-template-columns: 1fr; }
+  .inst-mgmt__grid { grid-template-columns: 1fr; }
+  .inst-mgmt__form-row { grid-template-columns: 1fr; }
+  .inst-mgmt__card-actions { flex-wrap: wrap; }
+}
